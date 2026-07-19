@@ -1,0 +1,19 @@
+# Compiled output
+bin/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.settings/
+.project
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Build tool output (if pom.xml / build.gradle is added later)
+target/
+build/

@@ -1,0 +1,10 @@
+[2026-07-17 19:11:37] SERVER STARTED on port 5000
+[2026-07-17 19:13:08] alice connected from /127.0.0.1:10166
+[2026-07-17 19:13:08] [19:13:08] *** alice joined the chat ***
+[2026-07-17 19:13:35] bob connected from /127.0.0.1:10169
+[2026-07-17 19:13:35] [19:13:35] *** bob joined the chat ***
+[2026-07-17 19:14:49] [19:14:49] alice: hi bob,this is alice
+[2026-07-17 19:15:08] [19:15:08] bob: hey alice,bob here
+[2026-07-17 19:16:05] PRIVATE bob -> alice: this is the secret  message
+[2026-07-17 19:22:47] [19:22:47] *** bob left the chat ***
+[2026-07-17 19:22:47] bob disconnected

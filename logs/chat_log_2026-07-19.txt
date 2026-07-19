@@ -1,0 +1,13 @@
+[2026-07-19 18:49:32] SERVER STARTED on port 5000
+[2026-07-19 18:51:21] alice connected from /127.0.0.1:1736
+[2026-07-19 18:51:21] [18:51:21] *** alice joined the chat ***
+[2026-07-19 18:51:39] bob connected from /127.0.0.1:11544
+[2026-07-19 18:51:39] [18:51:39] *** bob joined the chat ***
+[2026-07-19 18:52:11] [18:52:11] alice: hi bob,testing this out
+[2026-07-19 18:52:32] [18:52:32] bob: hey alice , working great
+[2026-07-19 18:53:23] PRIVATE bob -> alice: this is a private message
+[2026-07-19 18:55:17] Vansh connected from /127.0.0.1:12715
+[2026-07-19 18:55:17] [18:55:17] *** Vansh joined the chat ***
+[2026-07-19 19:22:35] [19:22:35] *** Vansh left the chat ***
+[2026-07-19 19:22:35] Vansh disconnected
+[2026-07-19 19:22:55] SERVER SHUTTING DOWN

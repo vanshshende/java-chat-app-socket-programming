@@ -1,0 +1,18 @@
+[2026-07-16 04:51:46] SERVER STARTED on port 5051
+[2026-07-16 04:51:47] alice connected from /127.0.0.1:50854
+[2026-07-16 04:51:47] [04:51:47] *** alice joined the chat ***
+[2026-07-16 04:51:48] [04:51:47] alice: hello everyone, alice here
+[2026-07-16 04:51:48] bob connected from /127.0.0.1:50862
+[2026-07-16 04:51:48] [04:51:48] *** bob joined the chat ***
+[2026-07-16 04:51:49] [04:51:49] bob: hey alice, bob here
+[2026-07-16 04:51:49] charlie connected from /127.0.0.1:50866
+[2026-07-16 04:51:49] [04:51:49] *** charlie joined the chat ***
+[2026-07-16 04:51:49] [04:51:49] *** charlie left the chat ***
+[2026-07-16 04:51:49] charlie disconnected
+[2026-07-16 04:51:50] PRIVATE alice -> bob: hi bob, this is private
+[2026-07-16 04:51:50] [04:51:50] *** bob is now known as robert ***
+[2026-07-16 04:51:51] [04:51:51] *** alice left the chat ***
+[2026-07-16 04:51:51] alice disconnected
+[2026-07-16 04:51:52] [04:51:52] *** robert left the chat ***
+[2026-07-16 04:51:52] robert disconnected
+[2026-07-16 04:51:52] SERVER SHUTTING DOWN
